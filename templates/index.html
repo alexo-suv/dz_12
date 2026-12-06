@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой блог достижений</title>
+    <!-- Шаг 3: связываем CSS с HTML -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Мои достижения и навыки</h1>
+        <p>Учебный блог: прогресс по дисциплинам</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Обо мне</h2>
+            <p>Я изучаю веб-разработку на Python и Flask.
+               Этот блог создан с использованием HTML и CSS.</p>
+            <img src="{{ url_for('static', filename='photo.jpg') }}" alt="Моё фото">
+        </section>
+
+        <section>
+            <h2>Мои навыки</h2>
+            <ul>
+                <li>Python</li>
+                <li>Flask</li>
+                <li>HTML и CSS</li>
+                <li>Базы данных SQLite</li>
+            </ul>
+            <a href="https://flask.palletsprojects.com" target="_blank">
+                Документация Flask
+            </a>
+        </section>
+
+        <!-- Шаг 5: таблица 8 колонок × 4 строки -->
+        <section>
+            <h2>Прогресс по дисциплинам</h2>
+            <table>
+                <tr>
+                    <th>Показатель</th>
+                    <th>Python</th>
+                    <th>HTML/CSS</th>
+                    <th>Flask</th>
+                    <th>SQL</th>
+                    <th>Git</th>
+                    <th>Алгоритмы</th>
+                    <th>JavaScript</th>
+                </tr>
+                <tr>
+                    <td>Процент выполнения темы</td>
+                    <td>100%</td>
+                    <td>90%</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                </tr>
+                <tr>
+                    <td>Процент выполнения ДЗ</td>
+                    <td>100%</td>
+                    <td>85%</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                </tr>
+                <tr>
+                    <td>Комментарии к теме</td>
+                    <td>Тема закрыта</td>
+                    <td>Осталось тестирование</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>—</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Мой учебный блог</p>
+    </footer>
+</body>
+</html>
